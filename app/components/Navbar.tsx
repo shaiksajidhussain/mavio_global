@@ -9,10 +9,9 @@ import ThemeToggle from "@/app/components/ThemeToggle";
 
 export default function Navbar() {
   const pathname = usePathname();
+  const heroPages = ["/", "/about", "/contact", "/accreditations"];
   const hasHeroImage =
-    pathname === "/" ||
-    pathname === "/contact" ||
-    /^\/products\/[^/]+$/.test(pathname);
+    heroPages.includes(pathname) || /^\/products\/[^/]+$/.test(pathname);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { scrollY } = useScroll();

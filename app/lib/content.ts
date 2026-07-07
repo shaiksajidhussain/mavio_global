@@ -1,8 +1,8 @@
 export const NAV_LINKS = [
-  { label: "About", href: "/#about" },
+  { label: "About", href: "/about" },
   { label: "Why Choose Us", href: "/#why-choose-us" },
   { label: "Products", href: "/products" },
-  { label: "Accreditations", href: "/#accreditations" },
+  { label: "Accreditations", href: "/accreditations" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -256,6 +256,84 @@ export const ACCREDITATIONS = [
   "FSSAI Licensed",
   "IEC (Importer Exporter Code) — DGFT",
   "GST & RCMC (Registration, Membership)",
+];
+
+export const ACCREDITATION_STATS = [
+  { value: 6, suffix: "", label: "Active Certifications" },
+  { value: 42, suffix: "+", label: "Export Markets" },
+  { value: 100, suffix: "%", label: "Compliance Rate" },
+];
+
+export const ACCREDITATION_DETAILS = [
+  {
+    code: "SBI",
+    title: "Spice Board of India",
+    subtitle: "Spice Board of India — Registered Exporter",
+    description:
+      "The Spice Board of India is the statutory body regulating the export of spices from India. As a registered exporter, Mavio Global is authorized to export all major spice categories including chilli, turmeric, pepper, and cardamom, with quality backed by Spice Board certification.",
+    issuingBody: "Ministry of Commerce & Industry, Government of India",
+    scope: "Red Chilli · Turmeric · Black Pepper · Cardamom · All Major Spices",
+  },
+  {
+    code: "FSSAI",
+    title: "FSSAI Licensed",
+    subtitle: "Food Safety and Standards Authority of India",
+    description:
+      "FSSAI licensing is the foundational food safety authorization for all food businesses in India. It ensures that every product handled, processed, and exported by Mavio Global meets India's domestic food safety standards, which are aligned with Codex Alimentarius principles.",
+    issuingBody: "Ministry of Health & Family Welfare, Government of India",
+    scope: "All Food & Agricultural Products",
+  },
+  {
+    code: "IEC",
+    title: "IEC — DGFT",
+    subtitle: "Importer Exporter Code",
+    description:
+      "The Importer Exporter Code (IEC) is the primary business identification number required for any entity conducting international trade from India. Issued by DGFT, it is mandatory for all export shipments, customs clearance, and foreign exchange transactions. Mavio Global holds an active IEC enabling seamless cross-border trade.",
+    issuingBody: "Directorate General of Foreign Trade, Ministry of Commerce",
+    scope: "All Import & Export Transactions",
+  },
+  {
+    code: "GST",
+    title: "GST",
+    subtitle: "GST Registration & Registration Cum Membership Certificate",
+    description:
+      "GST registration ensures Mavio Global is fully compliant with India's Goods and Services Tax framework, enabling smooth domestic procurement and input tax credit on exports. The RCMC (Registration Cum Membership Certificate) from the relevant Export Promotion Council authorizes us to avail export incentives and schemes under India's Foreign Trade Policy.",
+    issuingBody: "GSTN / Export Promotion Councils, Government of India",
+    scope: "Tax Compliance · Export Incentives · FTP Benefits",
+  },
+  {
+    code: "APEDA",
+    title: "APEDA Registered",
+    subtitle:
+      "Agricultural & Processed Food Products Export Development Authority",
+    description:
+      "APEDA registration is mandatory for exporters of scheduled agricultural and processed food products from India. It authorizes Mavio Global to export commodities including fresh fruits, vegetables, cereals, and processed foods to global markets, and enables access to APEDA's quality development and market promotion schemes.",
+    issuingBody: "Ministry of Commerce & Industry, Government of India",
+    scope: "Fresh Produce · Spices · Cereals · Processed Foods",
+  },
+  {
+    code: "MPEDA",
+    title: "MPEDA Registered",
+    subtitle: "Marine Products Export Development Authority",
+    description:
+      "MPEDA registration is the primary authorization required for any Indian entity exporting marine products. It ensures our shrimp and seafood exports meet the hygiene, traceability, and species-compliance requirements of importing countries including the EU, USA, and Japan.",
+    issuingBody: "Ministry of Commerce & Industry, Government of India",
+    scope: "Shrimps · Prawns · Seafood",
+  },
+];
+
+export const ABOUT_IMPACT_STATS = [
+  { index: "01", value: 50, suffix: "+", label: "Direct Farm Partnership" },
+  { index: "02", value: 100, suffix: "%", label: "Traceable Supply Chain" },
+  { index: "03", value: 6, suffix: "+", label: "Global Certifications" },
+  { index: "04", value: 1000, suffix: "+", label: "Tonnes / Year" },
+];
+
+export const ABOUT_PARAGRAPHS = [
+  "With our headquarters in Hyderabad, Telangana, and a strategic procurement network spanning India's most premium agricultural hubs, Mavio Global is a trusted international leader in the export of agricultural commodities, seafood, and specialty chemicals. Because we source directly from curated farming communities and state-of-the-art processing facilities, we help you secure the highest quality products that meet the rigorous regulatory expectations of today's global markets.",
+  "We are a premier export house that takes immense pride in providing our international buyers with industry-renowned quality, deep logistical expertise, and superior service. Our commitment to excellence extends far beyond our vast portfolio of products. Mavio Global's fully integrated supply chain—from ethical farm procurement and precision lab testing to doorstep logistics—ensures unparalleled quality control, traceability, and year-round reliability.",
+  "Backed by globally recognized accreditations including ISO 9001:2015, FSSC 22000, and BRC, we meet the highest international standards for food safety and operational integrity. This represents our unwavering commitment to Good Agricultural Practices (GAP) and ethical sourcing decisions that empower local farmers, protect the environment, and serve our international customers.",
+  "At Mavio Global, we are more than just commodity exporters — we partner with you to solve your toughest procurement challenges and deliver quality you can trust.",
 ];
 
 export const SOCIAL_LINKS = [

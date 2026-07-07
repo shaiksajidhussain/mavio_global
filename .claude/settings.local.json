@@ -57,13 +57,23 @@
       "Bash(rm -f /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/verify-variant1.mjs \\\\ *)",
       "Bash(node verify-contact.mjs)",
       "Bash(rm -f /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/verify-contact.mjs \\\\ *)",
-      "Bash(node verify-navtext.mjs)"
+      "Bash(node verify-navtext.mjs)",
+      "Bash(node verify-accred.mjs)",
+      "Bash(rm -f /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/verify-accred.mjs /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/shot-accred-*.png)",
+      "Read(//tmp/mavio-accred-hero/**)",
+      "Read(//private/tmp/mavio-accred-hero/**)",
+      "Bash(rm -rf /tmp/mavio-accred-hero)",
+      "Bash(node verify-accred-hero.mjs)",
+      "Bash(node verify-cards.mjs)",
+      "Bash(node verify-about.mjs)",
+      "Bash(rm -f /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/verify-about.mjs /Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/shot-about*.png)"
     ],
     "additionalDirectories": [
       "/private/tmp",
       "/tmp",
       "/Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio",
-      "/Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/app/products"
+      "/Users/sanju/Desktop/sanju_space/Personal_Space/Work/Mavio/app/products",
+      "/private/tmp/mavio-accred-hero"
     ]
   }
 }
