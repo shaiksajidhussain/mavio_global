@@ -1,0 +1,43 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { motion, useInView, useMotionValue, useSpring } from "motion/react";
+
+type CounterProps = {
+  value: number;
+  suffix?: string;
+  prefix?: string;
+  className?: string;
+};
+
+export default function Counter({
+  value,
+  suffix = "",
+  prefix = "",
+  className,
+}: CounterProps) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const isInView = useInView(ref, { once: true, margin: "-80px" });
+  const motionValue = useMotionValue(0);
+  const spring = useSpring(motionValue, { damping: 24, stiffness: 90 });
+
+  useEffect(() => {
+    if (isInView) {
+      motionValue.set(value);
+    }
+  }, [isInView, motionValue, value]);
+
+  useEffect(() => {
+    return spring.on("change", (latest) => {
+      if (ref.current) {
+        ref.current.textContent = `${prefix}${Math.round(latest)}${suffix}`;
+      }
+    });
+  }, [spring, prefix, suffix]);
+
+  return (
+    <motion.span ref={ref} className={className}>
+      {prefix}0{suffix}
+    </motion.span>
+  );
+}

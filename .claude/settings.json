@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv /tmp/imgtest.bin /tmp/imgtest.jpg)",
+      "Bash(curl -v \"https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?q=80&w=400&auto=format&fit=crop\" -o /tmp/mavio-check/test.jpg)"
+    ],
+    "additionalDirectories": [
+      "/private/tmp"
+    ]
+  }
+}

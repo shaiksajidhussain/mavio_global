@@ -1,26 +1,107 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --page-bg: #ffffff;
+  --page-bg-alt: #f4f2ec;
+  --text-primary: #171b24;
+  --text-muted: #5b6472;
+  --accent-gold: #ab7e2e;
+  --accent-gold-bright: #c69a4a;
+  --accent-gold-dark: #8a611f;
+  --scrim: #0a1220;
+  --scrim-foreground: #f3ede0;
+  --scrim-gold: #e8cd8a;
+  --scrim-gold-bright: #f0dba8;
+  --scrim-gold-dark: #96793f;
+}
+
+[data-theme="dark"] {
+  --page-bg: #0a1220;
+  --page-bg-alt: #060a13;
+  --text-primary: #f3ede0;
+  --text-muted: #97a1b8;
+  --accent-gold: #c9a55c;
+  --accent-gold-bright: #e8cd8a;
+  --accent-gold-dark: #96793f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-background: var(--page-bg);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-sans);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-navy: var(--page-bg);
+  --color-navy-deep: var(--page-bg-alt);
+  --color-gold: var(--accent-gold);
+  --color-gold-bright: var(--accent-gold-bright);
+  --color-gold-dark: var(--accent-gold-dark);
+  --color-ivory: var(--text-primary);
+  --color-slate: var(--text-muted);
+  --color-scrim: var(--scrim);
+  --color-scrim-foreground: var(--scrim-foreground);
+  --color-scrim-gold: var(--scrim-gold);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background: var(--accent-gold);
+  color: var(--scrim);
+}
+
+.gold-text {
+  background: linear-gradient(
+    135deg,
+    var(--accent-gold-bright),
+    var(--accent-gold) 45%,
+    var(--accent-gold-dark)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.gold-text-fixed {
+  background: linear-gradient(
+    135deg,
+    var(--scrim-gold-bright),
+    var(--scrim-gold) 45%,
+    var(--scrim-gold-dark)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.animate-shimmer {
+  background-size: 200% auto;
+  animation: shimmer 3.5s linear infinite;
 }
